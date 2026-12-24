@@ -20,8 +20,8 @@ All fights are 25-man heroic.
 - Blood Prince Council
 - Blood-Queen Lana'thel
 - Sindragosa
-- The Lich King (version 0.5.0 or newer)
-- The Lich King - One Chamber (version 0.5.0 or newer): a faster kill, meant to need only one trip into Frostmourne
+- The Lich King
+- The Lich King (One Chamber)
 
 ## Install
 
@@ -34,7 +34,7 @@ All fights are 25-man heroic.
 5. Click **Start & play**. WoW opens and logs in by itself when the server is ready (if it doesn't: `PULLSIM` / `pullsim`).
 6. Create a character of that class and enter the world. Your raid is waiting at the boss.
 
-The first start takes several minutes, once. Later starts are much faster.
+The first start takes around 2 minutes, once. Later starts are much faster.
 
 Everything stays in a `PullSim` folder next to the exe, and your normal WoW setup is put back when PullSim stops.
 
@@ -45,7 +45,7 @@ Everything stays in a `PullSim` folder next to the exe, and your normal WoW setu
 - **Fight:** pick the boss, then **Pull** and **Reset**. `/dbm pull 15` works too. The buttons below give you Battle
   Squawk, Hysteria, Tricks of the Trade, Power Infusion or Bloodlust / Heroism.
 - **Bots:** how hard the bots hit, for all of them or by class. Your own damage is never changed.
-- **Settings:** pull countdown, auto reset, ICC buff, Bloodlust at the pull, Demonic Pact, damage taken and healing.
+- **Settings:** pull countdown, auto reset, ICC buff, simulated latency, Bloodlust at the pull, Demonic Pact, damage taken and healing.
 - **Character:** import gear, gems, enchants, talents and glyphs from the Warmane armory by name or link. Pick
   professions, get any item or buff, or reset your talents.
 
