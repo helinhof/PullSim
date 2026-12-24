@@ -1,39 +1,57 @@
-# PullSim
+<p align="center"><img src="docs/icon.png" width="72" alt=""></p>
+<h1 align="center">PullSim</h1>
+<p align="center"><b>Icecrown Citadel boss practice, on repeat.</b></p>
 
-**Icecrown Citadel boss practice, on repeat.** An offline WoW 3.3.5a raid simulator: you plus 24 bots that play like a
-real raid (best-in-slot gear, rotations, cooldowns, mechanics) on **Lord Marrowgar** and **Deathbringer Saurfang**.
-Pull, reset, as many times as you want. Perfect that opener, test different builds and talents, rotations...
+An offline WoW 3.3.5a raid simulator: you plus 24 bots in best-in-slot gear that play their rotations and do the boss
+mechanics. Pull, reset, pull again, as many times as you want. Practice your opener, or compare builds, gear and rotations.
 
-<p align="center"><img src="docs/window.png" width="560" alt="PullSim window"></p>
+<p align="center"><img src="docs/launcher.png" width="640" alt="PullSim window: pick your class and spec, then Start &amp; play"></p>
 
-| Lord Marrowgar | Deathbringer Saurfang |
-|---|---|
-| <img src="docs/marrowgar-fight.jpg" alt="Lord Marrowgar pull with the bot raid"> | <img src="docs/saurfang-fight.jpg" alt="Deathbringer Saurfang pull"> |
+## Bosses
 
-<p align="center"><img src="docs/marrowgar-ready.jpg" width="820" alt="Raid waiting at Marrowgar's room with the PullSim panel"></p>
+All fights are 25-man heroic.
+
+- Lord Marrowgar
+- Lady Deathwhisper
+- Deathbringer Saurfang
+- Festergut
+- Rotface
+- Professor Putricide
+- Blood Prince Council
+- Blood-Queen Lana'thel
+- Sindragosa
+- The Lich King (version 0.5.0 or newer)
+- The Lich King - One Chamber (version 0.5.0 or newer): a faster kill, meant to need only one trip into Frostmourne
 
 ## Install
 
+**Needs:** Windows 10/11 64-bit and a WoW 3.3.5a (12340) client, in any language.
+
 1. Download **PullSim.exe** from the [latest release](../../releases/latest).
-2. Put it in your root WoW 3.3.5a folder, same place as `Wow.exe` and open it
-3. Optional: in **Character & raid**, pick your class and spec (for talents), the raid (tanks, healers, DPS), and one of your existing characters from other servers
-   to copy keybinds, macros and UI from.
-4. Click start and play and just wait, it will open wow client automatically when ready - username: PULLSIM password: pullsim.
-5. Create your character of that class and enter the world.
+2. Put it in your WoW 3.3.5a folder, next to `Wow.exe`, and open it.
+3. Pick your class and spec. You take that spec's place in the raid; tanking is left to the bots.
+4. Optional: choose one of your existing characters to copy its interface, keybinds and macros.
+5. Click **Start & play**. WoW opens and logs in by itself when the server is ready (if it doesn't: `PULLSIM` / `pullsim`).
+6. Create a character of that class and enter the world. Your raid is waiting at the boss.
 
-The first start takes a few minutes (once). After that, about 20 seconds.
+The first start takes several minutes, once. Later starts are much faster.
 
-Any 3.3.5a (12340) client works, in any language. Everything stays in a `PullSim` folder next to the exe; your normal
-WoW setup is put back when PullSim stops.
-
-**Needs:** Windows 10/11 64-bit.
+Everything stays in a `PullSim` folder next to the exe, and your normal WoW setup is put back when PullSim stops.
 
 ## In game
 
-Use the **PullSim panel**: pick the boss, **Pull** (or `/dbm pull "seconds"`), **Reset** anytime. **Settings**
-has difficulty, buffs, bot damage per class, give yourself items or buffs via id or name, select professions, reset talents and more.
+<p align="center"><img src="docs/addon.png" alt="The in-game PullSim panel: Fight, Bots, Settings and Character tabs"></p>
 
-## Update / uninstall
+- **Fight:** pick the boss, then **Pull** and **Reset**. `/dbm pull 15` works too. The buttons below give you Battle
+  Squawk, Hysteria, Tricks of the Trade, Power Infusion or Bloodlust / Heroism.
+- **Bots:** how hard the bots hit, for all of them or by class. Your own damage is never changed.
+- **Settings:** pull countdown, auto reset, ICC buff, Bloodlust at the pull, Demonic Pact, damage taken and healing.
+- **Character:** import gear, gems, enchants, talents and glyphs from the Warmane armory by name or link. Pick
+  professions, get any item or buff, or reset your talents.
 
-- **Update:** replace `PullSim.exe` with the new one. Files from older versions are replaced automatically.
-- **Uninstall:** **Quit**, then delete `PullSim.exe` and the `PullSim` folder.
+`/pullsim` shows or hides the panel.
+
+## Update or uninstall
+
+- **Update:** close PullSim and replace `PullSim.exe` with the new one. It updates its own files the next time it starts.
+- **Uninstall:** close WoW and PullSim, then delete `PullSim.exe` and the `PullSim` folder.
